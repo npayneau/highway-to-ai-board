@@ -1,0 +1,5 @@
+{
+  "name": "HighwayToAI - Dashboard Example",
+  "description": "A sophisticated dashboard to visualize and analyze feedback from the GENAI4DEV experimentation, featuring consolidated metrics and individual drill-downs.",
+  "requestFramePermissions": []
+}
